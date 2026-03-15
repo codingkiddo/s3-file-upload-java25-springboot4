@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: s3-file-upload
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+
+app:
+  aws:
+    region: ap-south-1
+    bucket: your-s3-bucket-name
+    endpoint:
+    access-key:
+    secret-key:
+    path-style: false
